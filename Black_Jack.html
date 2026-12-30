@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Jack</title>
+    <link rel="stylesheet" href="Black_Jack.css">
+    <link rel="stylesheet" href="Chips.css">
+</head>
+
+<body>
+
+    <script src="Black_Jack.js"></script>
+
+    <div id="div_einsatz_fenster">
+        <div class="div_chips">
+            <div class="div_chips_money">
+                <div class="pokerchip white" onclick="addChip(1)" id="chip_full"></div>
+                <div class="pokerchip red" onclick="addChip(5)" id="chip_full"></div>
+                <div class="pokerchip blue" onclick="addChip(10)" id="chip_full"></div>
+                <div class="pokerchip green" onclick="addChip(25)" id="chip_full"></div>
+                <div class="pokerchip black" onclick="addChip(100)" id="chip_full"></div>
+            </div>
+            <div class="div_money">Guthaben: 1000 JETONS</div>
+            <div class="div_line" style="top: 30vmin;"></div>
+            <div id="div_gewinnangabe">Fehler bei der Gewinnangabe</div>
+            <div id="bt_start_game" onclick="Spielstart()">Spiel Starten</div>
+            <div id="bt_all" onclick="chip_all()">All in</div>
+            <div class="div_line" style="top: 60vmin;"></div>
+            <div class="div_bet">Du hast keinen Einsatz!</div>
+            <div class="div_chips_bet">
+                <div class="pokerchip white" id="chip_empty"></div>
+                <div class="pokerchip red" id="chip_empty"></div>
+                <div class="pokerchip blue" id="chip_empty"></div>
+                <div class="pokerchip green" id="chip_empty"></div>
+                <div class="pokerchip black" id="chip_empty"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="div_no_bet">Du hast keinen Einsatz gemacht!</div>
+
+
+
+    <div class="p_img_line"></div>
+    <div class="d_img_line"></div>
+    <div class="s_img_line">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+        <img src="Bilder/Kartendeck Bilder/back@1x.png" alt="Kartenrückseite" class="s_img">
+
+    </div>
+
+
+    <div id="div_spieler_punkte">Spieler Punkte: <span id="spieler_punkte">0</span></div>
+    <div id="div_dealer_punkte">Dealer Punkte: <span id="dealer_punkte">?</span></div>
+    <div class="pokerchip Stay" id="bt_stay">Stay</div>
+
+    <script src="Black_Jack.js"></script>
+</body>
+
+</html>

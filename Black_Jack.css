@@ -1,0 +1,400 @@
+
+/* Haupteinstellungen */
+
+    /* Haupthintergrund */
+        body {
+            background: url('Bilder/Black_Jack_Tisch.png') no-repeat;
+            background-size: 100vw 100vh;
+            overflow: hidden;
+        }
+    /* Einsetzfenster */
+        #div_einsatz_fenster {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 10;
+            visibility: visible;
+        }
+    /* Allgemeine Chip einstellungen */
+        .div_chips {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                display: flex;
+                gap: 1vmin;
+                z-index: 11;
+                border: solid 0.5vmin black;
+                border-radius: 1vmin;
+                background-color: rgb(129, 143, 47);
+                height: 90vmin;
+                flex-direction: column;
+                width: 100vmin;
+            
+        }
+        #chip_empty {
+            filter: brightness(0.4);
+            cursor: not-allowed;
+        }
+        #chip_full {
+            filter: brightness(1);
+            cursor: pointer;
+        }
+        #chip_full:hover {
+            filter: brightness(1.2);
+        }
+        #chip_full:active {
+            transform: scale(0.95);
+        }
+
+    
+
+
+
+
+
+
+
+
+
+
+
+/* Position von Listen */
+
+    /* Allgemeine Karten Position */
+        .p_img, .d_img {    
+            background-color: white;
+            border: 0.1vmin solid black;
+            border-radius: 1vmin;
+            width: 20vmin;
+            transition: transform 0.6s ease-in;
+            
+        }
+    /* Spieler Karten */
+        .p_img_line {
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            gap: 1.5vw;
+            top: 68.33vh;
+            flex-wrap: wrap;
+            width: 99vw;
+            z-index: -1;
+        }
+    /* Dealer Karten */
+        .d_img_line {
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            gap: 1.5vw;
+            top: 5vh;
+            flex-wrap: wrap;
+            width: 99vw;
+            z-index: -1;
+        }
+    /* Gesetztes Chip Linie */
+        .div_chips_bet {
+            position: absolute;
+            transform: translateX(-50%);
+            display: flex;
+            justify-content: center;
+            left: 50vmin;
+            gap: 1vmin;
+            top: 70vmin;
+        }
+    /* Guthaben Chip Linie */
+        .div_chips_money {
+            position: absolute;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 1vmin;
+            justify-content: center;
+            left: 50vmin;
+            top: 10vmin;
+        }
+
+
+
+/* Knöpfe und Buttons */
+
+    /* Spiel Start */
+        #bt_start_game {    /* Knopf */
+            position: absolute;
+            top: 43%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 1.5vh 1.5vw;
+            font-size: 5vmin;
+            background-color: #2b2b2b;
+            color: white;
+            border: 0.2vmin solid black;
+            border-radius: 5vmin;
+            cursor: not-allowed;
+            z-index: 11;
+        }
+        #bt_start_game:hover {  /* hover */
+            filter: brightness(1.2);
+        }
+        #bt_start_game:active {
+            
+            transform: translate(-50%, -50%) scale(0.95);
+        }
+    
+    /* Allin/out */
+        #bt_all {
+            position: absolute;
+            top: 60%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 1.5vh 1.5vw;
+            font-size: 4vmin;
+            color: white;
+            cursor: pointer;
+            z-index: 11;
+            transition: all 0.3s ease;
+        }
+        
+        #bt_all::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 50%;
+            background-color: rgb(0, 0, 0);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        #bt_all:hover::after {
+            width: 80%; /* Linie wächst unter dem Wort */
+        }
+        #bt_all:hover {
+            color: rgb(0, 0, 0);
+        }
+
+    /* Stay */
+        #bt_stay {
+            cursor: pointer;
+            transition: all 0.2s;
+            position: absolute;
+            left: 3vw;
+            top: 35vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 4vmin;
+            visibility: hidden;
+        }
+        #bt_stay:active {
+            transform: scale(1.05) rotate(10deg);
+        }
+        #bt_stay:hover {
+            filter: brightness(1.2);
+        }
+
+    /* Split */
+        #bt_split {
+            cursor:pointer;
+            position: absolute;
+            width: 10vmin;
+            height: 5vmin;
+            transform: translateX(-50%);
+            left: 50vw;
+            top: 50vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border: solid black 2px;
+            border-radius: 10px;
+            font-size: 4vmin;
+            transition: all 0.2s;
+            visibility: hidden;
+        }
+        #bt_split:hover {
+            filter: brightness(1.2);
+            transform: translateX(-50%) scale(1.1);
+
+        }
+        #bt_split:active {
+            transform: translateX(-50%) scale(0.85);
+        }
+
+
+
+
+/* Anzeigetafeln */
+
+    /* Spieler Punkte */
+        #div_spieler_punkte {
+            position: absolute;
+            bottom: 2vh;
+            left: 1vw;
+            font-size: 3.5vmin;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 1.5vh 1.5vw;
+            border-radius: 1vmin;
+            visibility: hidden;
+        }
+    /* Dealer Punkte */
+        #div_dealer_punkte {
+            position: absolute;
+            top: 2vh;
+            left: 1vw;
+            font-size: 3.5vmin;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 1.5vh 1.5vw;
+            border-radius: 1vmin;
+            visibility: hidden;
+        }
+    /* Gewinnangebe */
+        #div_gewinnangabe {
+            position: absolute;
+            top: 45vh;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 4vmin;
+            color: white;
+            background-color: rgba(226, 11, 11, 0.7);
+            padding: 2vmin 4vmin;
+            border-radius: 1vmin;
+            visibility: hidden;
+            z-index: 11;
+            white-space: nowrap;
+        }
+    /* Fehlermendung kein bet */
+        .div_no_bet {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 5vmin;
+            color: white;
+            background-color: rgba(226, 11, 11);
+            padding: 2vmin 4vmin;
+            border-radius: 1vmin;
+            visibility: hidden;
+            z-index: 11;
+            white-space: nowrap;
+        }
+    /* Guthabenanzeige */
+        .div_money {
+            position: absolute;
+            transform: translate(-50%);
+            left: 50vmin;
+            z-index: 12;
+            font-size: 4vmin;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 1.5vh 1.5vw;
+            white-space: nowrap;
+            border-radius: 1vmin;
+            top: 2vmin
+        }
+    /* Gesetztanzeige */
+        .div_bet {
+            position: absolute;
+            transform: translate(-50%);
+            left: 50vmin;
+            top: 62vmin;
+            z-index: 12;
+            font-size: 4vmin;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 1.5vh 1.5vw;
+            white-space: nowrap;
+            border-radius: 1vmin;
+        }
+
+
+
+
+/* Zusatzeinstellungen */
+
+    /* Setzfenster Linien */
+        .div_line {
+            position: absolute;
+            height: 0.5vmin;
+            width: 100vmin;
+            background-color: black;
+            z-index: 11;
+        }
+
+    /* Dealer Karte 1 animation *//* 
+        #; */
+
+
+
+
+
+
+
+
+
+/* Kartenstarpel Knopf */
+.s_img_line {
+    position: absolute;
+    top: 30vh;
+    right: 25vmin;
+    visibility: hidden;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.s_img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: white;
+    border: 0.1vmin solid black;
+    border-radius: 1vmin;
+    width: 20vmin;
+}
+.s_img:nth-child(2) {
+    top: -0.5vmin;
+}
+.s_img:nth-child(3) {
+    top: -1.0vmin;
+}
+.s_img:nth-child(4) {
+    top: -1.5vmin;
+}
+.s_img:nth-child(5) {
+    top: -2.0vmin;
+}
+.s_img:nth-child(6) {
+    top: -2.5vmin;
+}
+.s_img:nth-child(7) {
+    top: -3.0vmin;
+}
+.s_img_line:active .s_img:nth-child(2) {
+    top: -0.3vmin;
+}
+.s_img_line:active .s_img:nth-child(3) {
+    top: -0.6vmin;
+}
+.s_img_line:active .s_img:nth-child(4) {
+    top: -1.0vmin;
+}
+.s_img_line:active .s_img:nth-child(5) {
+    top: -1.3vmin;
+}
+.s_img_line:active .s_img:nth-child(6) {
+    top: -1.6vmin;
+}
+.s_img_line:active .s_img:nth-child(7) {
+    top: -2.0vmin;
+}
+.s_img_line:hover .s_img {
+    filter: brightness(1.2);
+}
+
+
+
+

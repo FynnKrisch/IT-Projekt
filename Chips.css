@@ -1,0 +1,151 @@
+.pokerchip {
+  margin: 1.5vmin;
+  position: relative;
+  display: inline-block;
+  width: 15.1vmin;
+  height: 15.1vmin;
+  box-shadow: 0 0 0.5vmin 0.1vmin rgba(0, 0, 0, 0.5), 0 0 0.3vmin 0 rgba(0, 0, 0, 0.4) inset;
+  border-radius: 50%;
+  background-size: 15.1vmin 15.1vmin;
+  background-position: center center;
+}
+.pokerchip:before {
+  position: absolute;
+  content: "";
+  z-index: 1;
+  width: 11.7vmin;
+  height: 11.7vmin;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  top: 7.55vmin;
+  left: 7.55vmin;
+  background-size: 15.1vmin 15.1vmin;
+  background-position: center center;
+}
+.pokerchip:after {
+  z-index: 2;
+  position: absolute;
+  content: "25";
+  text-align: center;
+  font: bold 5vmin/11.1vmin Arial;
+  white-space: pre;
+  width: 11.1vmin;
+  height: 11.1vmin;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  top: 7.55vmin;
+  left: 7.55vmin;
+  text-shadow: -0.1vmin -0.1vmin 0px rgba(0, 0, 0, 0.3), 0.1vmin 0.1vmin 0px rgba(255, 255, 255, 0.2);
+}
+
+.white {
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.75vmin, #fff 6.75vmin, #fff 8.35vmin, transparent 8.35vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, transparent 11.34304vmin, transparent 15.1vmin), linear-gradient(120deg, #dddddd 0, #dddddd 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, #dddddd 11.34304vmin, #dddddd 15.1vmin);
+}
+.white:before {
+  border: 0.8vmin solid #dddddd;
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(30deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(90deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(120deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(150deg, #C1C1C1 0, #C1C1C1 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, #C1C1C1 11.07104vmin, #C1C1C1 15.1vmin);
+}
+.white:after {
+  content: "1";
+  background: #dddddd;
+  color: #C1C1C1;
+}
+.red {
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.75vmin, #fff 6.75vmin, #fff 8.35vmin, transparent 8.35vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, transparent 11.34304vmin, transparent 15.1vmin), linear-gradient(120deg, #800000 0, #800000 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, #800000 11.34304vmin, #800000 15.1vmin);
+}
+.red:before {
+  border: 0.8vmin solid #800000;
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(30deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(90deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(120deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(150deg, #6C0000 0, #6C0000 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, #6C0000 11.07104vmin, #6C0000 15.1vmin);
+}
+.red:after {
+  content: "5";
+  background: #800000;
+  color: #6C0000;
+}
+.blue {
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.75vmin, #fff 6.75vmin, #fff 8.35vmin, transparent 8.35vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, transparent 11.34304vmin, transparent 15.1vmin), linear-gradient(120deg, #000099 0, #000099 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, #000099 11.34304vmin, #000099 15.1vmin);
+}
+.blue:before {
+  border: 0.8vmin solid #000099;
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(30deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(90deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(120deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(150deg, #00016C 0, #00016C 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, #00016C 11.07104vmin, #00016C 15.1vmin);
+}
+.blue:after {
+  content: "10";
+  background: #000099;
+  color: #00016C;
+}
+.green {
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.75vmin, #fff 6.75vmin, #fff 8.35vmin, transparent 8.35vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, transparent 11.34304vmin, transparent 15.1vmin), linear-gradient(120deg, #008000 0, #008000 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, #008000 11.34304vmin, #008000 15.1vmin);
+}
+.green:before {
+  border: 0.8vmin solid #008000;
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(30deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(90deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(120deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(150deg, #016C00 0, #016C00 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, #016C00 11.07104vmin, #016C00 15.1vmin);
+}
+.green:after {
+  content: "25";
+  background: #008000;
+  color: #016C00;
+}
+.black {
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.75vmin, #fff 6.75vmin, #fff 8.35vmin, transparent 8.35vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, transparent 11.34304vmin, transparent 15.1vmin), linear-gradient(120deg, #222222 0, #222222 9.74304vmin, #fff 9.74304vmin, #fff 11.34304vmin, #222222 11.34304vmin, #222222 15.1vmin);
+}
+.black:before {
+  border: 0.8vmin solid #222222;
+  background-image: linear-gradient(0deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(30deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(60deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(90deg, transparent 0, transparent 6.95vmin, #EBEBEB 6.95vmin, #EBEBEB 8.15vmin, transparent 8.15vmin, transparent 15.1vmin), linear-gradient(120deg, transparent 0, transparent 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, transparent 11.07104vmin, transparent 15.1vmin), linear-gradient(150deg, #000000 0, #000000 9.87104vmin, #EBEBEB 9.87104vmin, #EBEBEB 11.07104vmin, #000000 11.07104vmin, #000000 15.1vmin);
+}
+.black:after {
+  content: "100";
+  background: #222222;
+  color: #000000;
+}
+.Stay {
+  width: 20vmin;
+  height: 20vmin;
+  background-size: 20vmin 20vmin;
+  background-position: center center;
+  background-image: linear-gradient(0deg, transparent 0, transparent 8.94vmin, #fff 8.94vmin, #fff 11.06vmin, transparent 11.06vmin, transparent 20vmin), linear-gradient(60deg, transparent 0, transparent 12.9vmin, #fff 12.9vmin, #fff 15vmin, transparent 15vmin, transparent 20vmin), linear-gradient(120deg, #6a0dad 0, #6a0dad 12.9vmin, #fff 12.9vmin, #fff 15vmin, #6a0dad 15vmin, #6a0dad 20vmin);
+}
+
+.Stay:before {
+  width: 15.5vmin;
+  height: 15.5vmin;
+  border: 1.1vmin solid #6a0dad;
+  background-size: 20vmin 20vmin;
+  background-position: center center;
+  transform: translate(-50%, -50%);
+  top: 10vmin;
+  left: 10vmin;
+  background-image: linear-gradient(0deg, transparent 0, transparent 9.2vmin, #EBEBEB 9.2vmin, #EBEBEB 10.8vmin, transparent 10.8vmin, transparent 20vmin), linear-gradient(30deg, transparent 0, transparent 13.07vmin, #EBEBEB 13.07vmin, #EBEBEB 14.67vmin, transparent 14.67vmin, transparent 20vmin), linear-gradient(60deg, transparent 0, transparent 13.07vmin, #EBEBEB 13.07vmin, #EBEBEB 14.67vmin, transparent 14.67vmin, transparent 20vmin), linear-gradient(90deg, transparent 0, transparent 9.2vmin, #EBEBEB 9.2vmin, #EBEBEB 10.8vmin, transparent 10.8vmin, transparent 20vmin), linear-gradient(120deg, transparent 0, transparent 13.07vmin, #EBEBEB 13.07vmin, #EBEBEB 14.67vmin, transparent 14.67vmin, transparent 20vmin), linear-gradient(150deg, #4b0082 0, #4b0082 13.07vmin, #EBEBEB 13.07vmin, #EBEBEB 14.67vmin, #4b0082 14.67vmin, #4b0082 20vmin);
+}
+
+.Stay:after {
+  content: "STAY";
+  background: #6a0dad;
+  color: #4b0082;
+  width: 14.7vmin;
+  height: 14.7vmin;
+  transform: translate(-50%, -50%);
+  top: 10vmin;
+  left: 10vmin;
+  font: bold 4.5vmin/14.7vmin Arial;
+}
+
+
+
+
+.flying-chip {
+    position: fixed;
+    z-index: 9999;
+    transition: all 0.6s cubic-bezier(0.5, 0, 0.5, 1);
+}
+
+/* Animationen */
+@keyframes chip-bounce {
+    0% { transform: scale(1); }
+    100% { transform: scale(1); }
+}
+
+.chip-moving {
+    animation: chip-bounce 0.6s ease-in-out;
+}
+
